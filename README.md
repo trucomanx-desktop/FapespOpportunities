@@ -8,12 +8,23 @@ Program to list FAPESP opportunities
 
 To install the package from [PyPI](https://pypi.org/project/fapesp-opportunities/), follow the instructions below:
 
+### With pip
 
 ```bash
 pip install --upgrade fapesp-opportunities
 ```
 
 Execute `which fapesp-opportunities` to see where it was installed, probably in `/home/USERNAME/.local/bin/fapesp-opportunities`.
+
+### With pipx (recommended for desktop applications)
+
+```bash
+py -m pip install --user pipx
+py -m pipx ensurepath
+pipx install fapesp_opportunities
+```
+
+If you need to upgrade later: `pipx upgrade fapesp_opportunities`
 
 ### Using
 
